@@ -1,10 +1,6 @@
-import { StrictMode } from 'react'
+import { createElement } from 'react';
 import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.jsx'
 
-createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-)
+const element = createElement('h3', { className: 'title' }, '"Я не потерпел неудачу. Я просто нашёл 10 тыс. вариантов, которые не работают. © Томас Эдисон');
+const root = createRoot(document.getElementById('root'))
+root.render(element)
